@@ -1,0 +1,13 @@
+{
+  "Replace": {
+    "src/cmd/dist/build.go": "Overlays/driver/src/cmd/dist/build.go",
+    "src/internal/platform/supported.go": "Overlays/driver/src/internal/platform/supported.go",
+    "src/internal/platform/zosarch.go": "Overlays/driver/src/internal/platform/zosarch.go",
+    "src/runtime/defs_darwin_arm.go": "Overlays/driver/src/runtime/defs_darwin_arm.go",
+    "src/runtime/os_darwin_arm.go": "Overlays/driver/src/runtime/os_darwin_arm.go",
+    "src/runtime/rt0_darwin_arm.s": "Overlays/driver/src/runtime/rt0_darwin_arm.s",
+    "src/runtime/signal_darwin_arm.go": "Overlays/driver/src/runtime/signal_darwin_arm.go",
+    "src/runtime/sys_darwin_32.go": "Overlays/driver/src/runtime/sys_darwin_32.go",
+    "src/runtime/sys_darwin_arm.s": "Overlays/driver/src/runtime/sys_darwin_arm.s"
+  }
+}

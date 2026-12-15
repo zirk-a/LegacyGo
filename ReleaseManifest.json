@@ -1,0 +1,27 @@
+{
+  "version": "0.1",
+  "component": "LegacyGo",
+  "packages": [
+    {
+      "file": "LegacyGo-0.1-macos-arm64.tar.gz",
+      "bytes": 76059595,
+      "sha256": "dcb5e1d9b203d60536750b1b903264c04a7bf7ba939032e49d6fa35c5d353c47",
+      "configuration": {
+        "go_root": "Packages/LegacyGo-macos-arm64"
+      }
+    },
+    {
+      "file": "LegacyGo-0.1-macos-x86_64.tar.gz",
+      "bytes": 103852577,
+      "sha256": "d53f53c443c6b1620ff46d46de750324a924a9f06798df05b4cac59362340a42",
+      "configuration": {
+        "go_root": "Packages/LegacyGo-macos-x86_64"
+      }
+    },
+    {
+      "file": "LegacyGo-0.1-sources.tar.gz",
+      "bytes": 169523,
+      "sha256": "b4e787d5f45320ce23c6ebe42dd33f92710a9fa29217bfc8a919f4ffc54bf150"
+    }
+  ]
+}

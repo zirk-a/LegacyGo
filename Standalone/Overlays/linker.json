@@ -1,0 +1,11 @@
+{
+  "Replace": {
+    "src/cmd/link/internal/arm/asm.go": "Overlays/linker/src/cmd/link/internal/arm/asm.go",
+    "src/cmd/link/internal/arm/obj.go": "Overlays/linker/src/cmd/link/internal/arm/obj.go",
+    "src/cmd/link/internal/ld/data.go": "Overlays/linker/src/cmd/link/internal/ld/data.go",
+    "src/cmd/link/internal/ld/macho.go": "Overlays/linker/src/cmd/link/internal/ld/macho.go",
+    "src/cmd/link/internal/ld/sym.go": "Overlays/linker/src/cmd/link/internal/ld/sym.go",
+    "src/internal/platform/supported.go": "Overlays/linker/src/internal/platform/supported.go",
+    "src/internal/platform/zosarch.go": "Overlays/linker/src/internal/platform/zosarch.go"
+  }
+}

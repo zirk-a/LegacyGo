@@ -1,0 +1,30 @@
+{
+  "Replace": {
+    "src/cmd/dist/build.go": "Overlays/runtime/src/cmd/dist/build.go",
+    "src/internal/platform/supported.go": "Overlays/runtime/src/internal/platform/supported.go",
+    "src/internal/platform/zosarch.go": "Overlays/runtime/src/internal/platform/zosarch.go",
+    "src/runtime/asm_arm.s": "Overlays/runtime/src/runtime/asm_arm.s",
+    "src/runtime/cgo/gcc_arm.S": "Overlays/runtime/src/runtime/cgo/gcc_arm.S",
+    "src/runtime/cgo/gcc_unix.c": "Overlays/runtime/src/runtime/cgo/gcc_unix.c",
+    "src/runtime/cgo/pthread_unix.c": "Overlays/runtime/src/runtime/cgo/pthread_unix.c",
+    "src/runtime/defs_darwin_arm.go": "Overlays/runtime/src/runtime/defs_darwin_arm.go",
+    "src/runtime/os_darwin.go": "Overlays/runtime/src/runtime/os_darwin.go",
+    "src/runtime/os_darwin_arm.go": "Overlays/runtime/src/runtime/os_darwin_arm.go",
+    "src/runtime/rt0_darwin_arm.s": "Overlays/runtime/src/runtime/rt0_darwin_arm.s",
+    "src/runtime/signal_arm.go": "Overlays/runtime/src/runtime/signal_arm.go",
+    "src/runtime/signal_darwin_arm.go": "Overlays/runtime/src/runtime/signal_darwin_arm.go",
+    "src/runtime/sys_darwin.go": "Overlays/runtime/src/runtime/sys_darwin.go",
+    "src/runtime/sys_darwin_32.go": "Overlays/runtime/src/runtime/sys_darwin_32.go",
+    "src/runtime/sys_darwin_arm.s": "Overlays/runtime/src/runtime/sys_darwin_arm.s",
+    "src/runtime/sys_ios_arm.s": "Overlays/runtime/src/runtime/sys_ios_arm.s",
+    "src/runtime/tls_arm.s": "Overlays/runtime/src/runtime/tls_arm.s",
+    "src/syscall/ios7_arm_compat.go": "Overlays/runtime/src/syscall/ios7_arm_compat.go",
+    "src/syscall/ios7_arm_msync.go": "Overlays/runtime/src/syscall/ios7_arm_msync.go",
+    "src/syscall/syscall_darwin_arm.go": "Overlays/runtime/src/syscall/syscall_darwin_arm.go",
+    "src/syscall/zerrors_darwin_arm.go": "Overlays/runtime/src/syscall/zerrors_darwin_arm.go",
+    "src/syscall/zsyscall_darwin_arm.go": "Overlays/runtime/src/syscall/zsyscall_darwin_arm.go",
+    "src/syscall/zsyscall_darwin_arm.s": "Overlays/runtime/src/syscall/zsyscall_darwin_arm.s",
+    "src/syscall/zsysnum_darwin_arm.go": "Overlays/runtime/src/syscall/zsysnum_darwin_arm.go",
+    "src/syscall/ztypes_darwin_arm.go": "Overlays/runtime/src/syscall/ztypes_darwin_arm.go"
+  }
+}
